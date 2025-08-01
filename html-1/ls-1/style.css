@@ -1,0 +1,26 @@
+.h 
+                        
+
+.a button:active {
+    background: red;
+    color: #fff;
+    padding: 20px 40px;
+    border-radius: 15px;
+}
+
+.f input:focus {
+    border: 3px solid purple;
+}
+
+.title::after {
+    content: "✨";
+}
+    
+p::first-line{
+    color: rgb(0, 255, 72);
+}
+
+p::first-letter{
+    color:rgb(0, 255, 72) ;
+    font-size: 40px;
+}

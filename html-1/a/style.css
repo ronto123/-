@@ -1,0 +1,34 @@
+body{
+    margin: 70px 40px 50px 30px;
+    background: #020A18;
+    text-align: center;
+    display: flex;
+    justify-items: center;  
+
+    gap: 50px;
+    font-size: 16px;
+}
+
+.ali1{
+    margin: 70px 40px 30px 40px;
+    padding: 70px 0;
+}
+
+.ali1 h1{
+    color: white;
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.ali1 ul li{
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    list-style: none
+}

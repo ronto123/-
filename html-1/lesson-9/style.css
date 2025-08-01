@@ -1,0 +1,41 @@
+li::before{
+    content: "✔️";
+}
+
+ul{
+    list-style: none;
+}
+
+li:first-child(1) {
+  text-decoration:line-through;
+}
+
+li:nth-child(2) {
+  color: red;
+}
+
+li:nth-child(3) {
+    font-style: italic;
+}
+
+li:nth-child(4) {
+    text-transform: uppercase;
+}
+ 
+button{
+    margin-left: 120px;
+    background: rgb(25, 170, 237);
+    padding: 10px 30px;
+    border-radius: 15px;
+    border: none;
+}
+
+.block-1 {
+    background: rgb(13, 59, 37);
+  color: #fff;
+}
+
+.block-2 {
+    background: rgb(55, 58, 57);
+  color: #fff;
+}

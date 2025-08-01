@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+h1{
+    font-size: 56px;/* размер текста*/
+    color: black; /* тексттин тусу */
+    background: aqua; /* фондун тусу */
+    margin: 0 0 20px 0; /* сырткы отступ*/
+    border: 2px solid black; /*блоктун кыры*/
+    text-align: center; /*текстин жайгашуусу */
+}
+
+p{
+    font-size: 15px;
+    color: black;
+    margin: 0 0 20px 0;
+    border: 6px solid green;
+    text-align: center;
+}
+рпооы

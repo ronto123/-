@@ -1,0 +1,17 @@
+header {
+    padding: 50px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.title {
+    font-size: 60px;
+    font-family: 'roboto', sans-serif;
+    margin: 30px;
+}
+
+.banner {
+   display: flex;
+   justify-content: center;
+}

@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body{
+    background: 
+        rgb(34, 34, 133)
+    ;
+}
+
+h5 {
+    color: blue;
+    margin-bottom: 15px;
+    font-size: 25px;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+h1{
+    color: #fff;
+    font-size: 40px;
+    margin: 20px 0 20px 50px;
+    
+}
+
+p {
+    font-size: 20px;
+    color: #fff;
+    margin: 20px 10px 20px 50px;
+}
+
+.block-3 {
+    border-radius: 5px;
+    color: #fff;
+    padding: 12px 30px;
+    background: blue;
+    border: none;
+    margin: 20px 0 20px 50px;
+}
+
+.block-4 {
+    border-radius: 5px;
+    border: solid 2px;
+    background: #333;
+    margin-left: 20px;
+    color: rgb(34, 34, 133);
+    padding: 12px 30px;
+    
+
+}

@@ -1,0 +1,45 @@
+
+.block-1{
+    background: rgb(59, 117, 164);
+    color: #fff;
+    padding: 20px 40px;
+    border-radius: 15px;
+}
+
+.block-2 button:hover {
+    background: rgb(57, 147, 57);
+    color: #fff;
+    padding: 20px 40px;
+    border-radius: 15px;
+}
+
+.block-3 button:active {
+    background: gray;
+    color: #fff;
+    padding: 20px 40px;
+    border-radius: 15px;
+}
+
+li::before{
+    content: "✔️";
+}
+
+ul{
+    list-style: none;
+}
+
+li:first-child(1) {
+  text-decoration:line-through;
+}
+
+li:nth-child(2) {
+  color: red;
+}
+
+li:nth-child(3) {
+    font-style: italic;
+}
+
+li:nth-child(4) {
+    text-transform: uppercase;
+}
